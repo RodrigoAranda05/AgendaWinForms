@@ -6,7 +6,15 @@ using System.Threading.Tasks;
 
 namespace AgendaWinForms.Models
 {
-    internal class Compromisso
+    public class Compromisso
     {
+        public int Id { get; set; }
+        public string Titulo { get; set; }
+        public string Descricao { get; set; }
+        public DateTime DataHora { get; set; }
+        public string Recorrencia { get; set; }
+        public string Categoria { get; set; } 
+        public int LembreteMinutosAntes { get; set; }
+        public bool Concluido { get; set; }
     }
 }
